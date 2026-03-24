@@ -1,0 +1,134 @@
+/* Google Font + Base Styling */
+body{
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    margin: 0;
+    overflow-x: hidden;
+    animation: fadeIn 0.5s ease-in;
+}
+
+/* Color Variables */
+:root{
+    --primary-color: #4a90e2;
+    --accent-color: #ff6b6b;
+}
+
+/* Card Styling */
+.card{
+    border: none;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+/* Card Hover Effect */
+.card:hover{
+    transform: translateY(-5px);
+}
+
+/* Buttons */
+.btn-primary{
+    background-color: var(--primary-color);
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover{
+    background-color: #357abd;
+    transform: scale(1.05);
+}
+
+.btn-danger{
+    transition: all 0.3s ease;
+}
+
+.btn-danger:hover{
+    transform: scale(1.05);
+}
+
+/* Links */
+a{
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover{
+    color: var(--accent-color);
+    text-decoration: underline;
+}
+
+/* Input Fields */
+.form-control{
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.form-control:focus{
+    border-color: var(--primary-color);
+    box-shadow: 0 0 5px rgba(74,144,226,0.5);
+}
+
+/* Headings */
+h2, h3{
+    font-weight: 600;
+}
+
+/* Smooth Transitions */
+*{
+    transition: all 0.3s ease-in-out;
+}
+
+/* 🔥 FINAL DARK MODE (100% WORKING) */
+body.dark-mode{
+    background: #121212 ;
+    background-image: none ;
+    color: white ;
+}
+
+/* Cards */
+body.dark-mode .card{
+    background-color: #1e1e1e ;
+    color: white ;
+}
+
+/* Navbar */
+body.dark-mode .navbar{
+    background-color: #000 ;
+}
+
+/* Text */
+body.dark-mode .text-muted{
+    color: #bbbbbb ;
+}
+
+/* Links */
+body.dark-mode a{
+    color: #90caf9 ;
+}
+
+/* Buttons */
+body.dark-mode .btn-primary{
+    background-color: #1976d2;
+}
+
+/* 🔥 Page Animation */
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile Responsive Fix */
+@media (max-width: 576px){
+    .card{
+        padding: 15px;
+    }
+}

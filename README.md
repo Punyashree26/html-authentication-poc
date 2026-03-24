@@ -1,83 +1,64 @@
-# HTML Authentication System POC
+# 🔐 Authentication System Styling (Bootstrap Styled)
 
-This project is a simple HTML-based authentication system created as a Proof of Concept (POC).
+## 📌 Project Description
 
-## Pages Included
+This project is a responsive Authentication System built using **HTML5, Bootstrap 5, and custom CSS**.
+The goal of this project is to transform basic HTML authentication pages into a professional and visually appealing user interface.
 
-### 1. Login Page
-The Login Page allows existing users to enter their username and password.
-
-Features:
-- Login button redirects to the Dashboard page
-- **Forgot Password?** link for password recovery
-- **Create a New Account** link for new users
+The application includes all essential authentication pages with proper layout, styling, and responsiveness.
 
 ---
 
-### 2. Registration Page
-The Registration Page allows new users to create an account.
+## 📄 Pages Included
 
-Users can enter:
-- Name
-- Email ID
-- Phone Number
-- Password
-- Confirm Password
-
-After clicking **Register**, the user is redirected to the Login page.
-
-Includes:
-- **I already have an account** link to return to Login
+* Login Page
+* Registration Page
+* Forgot Password Page
+* Reset Password Page
+* Dashboard Page
 
 ---
 
-### 3. Forgot Password Page
-This page helps users recover their account.
+## 🎨 Design Features
 
-Users can:
-- Enter their registered email ID
-- Click **Send Password Reset Link**
-
-After submission, the user is redirected to the Login page.
-
----
-
-### 4. Reset Password Page
-This page allows users to set a new password.
-
-Fields included:
-- New Password
-- Confirm Password
-
-After clicking **Update Password**, the user is redirected to the Login page.
+* Bootstrap card-based layout
+* Styled form inputs and buttons
+* Responsive grid system
+* Custom color theme and gradient background
+* Hover effects and smooth transitions
+* Password visibility toggle feature
 
 ---
 
-### 5. Dashboard Page
-The Dashboard is displayed after successful login.
+## 📸 Screenshots
 
-It shows:
-- **"Welcome to My Dashboard"** message
-- Logout option that redirects back to the Login page
+### 🔑 Login Page
 
----
+![Login](screenshots/login.png)
 
-## Technology Used
-- HTML only
+### 📝 Register Page
 
----
+![Register](screenshots/register.png)
 
-## Notes
-- No CSS used
-- No JavaScript used
-- Navigation is implemented using anchor links (`href`) and form actions
+### 🔐 Forgot Password Page
 
----
+![Forgot Password](screenshots/forgot-password.png)
 
-## Project Purpose
-This project demonstrates the basic flow of an authentication system using static HTML pages.
+### 🔄 Reset Password Page
+
+![Reset Password](screenshots/reset-password.png)
+
+### 📊 Dashboard Page
+
+![Dashboard](screenshots/dashboard.png)
 
 ---
 
-## Author
-Punya Shree
+## ▶️ How to Run
+
+1. Clone or download this repository
+2. Open the project folder
+3. Run index.html in any web browser
+4. Navigate through the application
+
+
